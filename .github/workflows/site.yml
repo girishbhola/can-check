@@ -1,0 +1,42 @@
+name: Publish site
+on:
+  push:
+  schedule:
+    - cron: "17 1 * * *"   # 6:47 am in India, every day
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: site
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.event_name != 'push' || github.ref_name == github.event.repository.default_branch   # works whether your branch is called main or master
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v6
+      - name: Get today's headlines
+        if: github.event_name != 'push'
+        continue-on-error: true   # no news today is no reason to stop publishing
+        run: |
+          node tools/update_news.mjs
+          git config user.name "news-bot"
+          git config user.email "news-bot@users.noreply.github.com"
+          git add data/news.json
+          git diff --cached --quiet || (git commit -m "Daily water news" && git pull --rebase && git push)
+      - name: Check that every file was uploaded
+        run: node tools/check_upload.mjs
+      - name: Collect the app's files
+        run: mkdir dist && cp -r index.html start.js app.js core.js config.js sw.js data fonts lib models vendor views dist
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: dist
+      - id: deploy
+        uses: actions/deploy-pages@v5

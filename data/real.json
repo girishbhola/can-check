@@ -1,0 +1,47 @@
+{"note":"Every figure here is copied from a published source. Nothing is estimated.",
+"raipur":{"title":"20 samples of RO purified water, Raipur, January-February 2020","src":"https://jru-b.com/HTMLPaper.aspx?Journal=Journal+of+Ravishankar+University%3BPID%3D2024-37-1-11","cite":"Bhoi and others, Journal of Ravishankar University, 2024","tds":[52.66,28,565,166.66,32.66,679.33,119.33,716.66,109,22,188.66,41,312.33,111,538,594.33,50.33,6,41,52],"hard":[30,30,210,65,30,240,61.66,203.33,85,43.33,60,30,116.66,53.33,181.66,175,31.66,28.33,30,25]},
+"srinagar":{"src":"https://iwaponline.com/washdev/article/13/8/595/96834/A-case-study-of-comparative-techno-economic-and","rows":[{"tap":236.8,"ro":31.9,"tapHard":193.2,"roHard":92.2},{"tap":236.9,"ro":34.4,"tapHard":197.8,"roHard":94}]},
+"nagla":{"src":"https://www.indiawaterportal.org/groundwater/beyond-the-tap-the-hidden-dangers-of-rural-groundwater","raw":3748,"ro":442,"rawHard":1030,"roHard":106},
+"indore":{"src":"https://www.icontrolpollution.com/articles/physicochemical-analysis-of-packaged-drinking-waterin-indore-city-mp-india-.pdf","cite":"Journal of Industrial Pollution Control, 2009","tds":[73,65,84,49,77,177,33,77,73,100,88],"hard":[14,54,18,24,64,148,4,56,58,18,120]},
+"jar20":{"src":"https://consumeraffairs.gov.in/public/upload/admin/cmsfiles/consumer_products/20-Litre_Packaged_Drinking_Water_consumer_products.pdf","cite":"Consumer Voice, samples bought before March 2017, on the Department of Consumer Affairs site","rows":[
+ {"brand":"DJB Jal","tds":95,"germs":"No failure reported"},{"brand":"Aquafina","tds":null,"germs":"No failure reported"},{"brand":"Bisleri","tds":98,"germs":"Failed: high colony count"},{"brand":"Kinley","tds":27,"germs":"Failed: high colony count"},{"brand":"Pure Drop","tds":null,"germs":"Failed: high colony count, Pseudomonas, yeast and mould"}]},
+"litre1":{"src":"https://consumeraffairs.gov.in/public/upload/admin/cmsfiles/consumer_products/Drinking_Water__392.121_KB_consumer_products.pdf","rows":[{"brand":"Rail Neer","tds":126},{"brand":"Aquafina","tds":9}]},
+"brands":[
+ {
+  "id": "bisleri",
+  "name": "Bisleri",
+  "maker": "Bisleri International",
+  "claim": "The maker states a TDS of up to 150 ppm, with added minerals.",
+  "alert": "In November 2026 the food regulator FSSAI called two Bisleri samples unsafe, one over chemicals and one over coliform bacteria, and approved a prosecution. Bisleri disputes this and says its water is safe.",
+  "alertSrcs": [
+   [
+    "Business Standard",
+    "https://www.business-standard.com/industry/news/fssai-sanctions-prosecution-against-bisleri-over-unsafe-water-sample-126112200774_1.html"
+   ],
+   [
+    "Reuters, in Sowetan",
+    "https://www.sowetan.co.za/news/world/2026-11-30-india-seeks-to-make-glaring-example-of-bisleri-in-unsafe-water-case/"
+   ],
+   [
+    "Gulf News",
+    "https://gulfnews.com/world/asia/india/is-bisleri-bottled-water-safe-what-tests-reveal-and-what-you-should-know-1.500757814"
+   ]
+  ],
+  "src": "https://www.bisleri.com/bisleri-water-bottles/BISW-20LTR01-100.html"
+ },
+ {
+  "id": "kinley",
+  "name": "Kinley",
+  "maker": "Coca-Cola"
+ },
+ {
+  "id": "aquafina",
+  "name": "Aquafina",
+  "maker": "PepsiCo"
+ },
+ {
+  "id": "bailley",
+  "name": "Bailley",
+  "maker": "Parle Agro"
+ }
+]}

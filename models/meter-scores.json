@@ -1,0 +1,1 @@
+{"metrics": {"same_style": {"exact": 0.9393, "share_confident": 0.8153, "exact_when_confident": 0.9917}, "unseen_font": {"exact": 0.8433, "share_confident": 0.6605, "exact_when_confident": 0.9799}, "test_images": 4000}, "together": {"exact": 0.85, "share_confident": 0.6402, "exact_when_confident": 0.9875}}

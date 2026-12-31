@@ -1,0 +1,2791 @@
+{
+ "checked": "30 December 2026",
+ "sources": {
+  "aquacart": [
+   "AquaCart, Bengaluru",
+   "https://www.aquacart.store/"
+  ],
+  "aqua20": [
+   "20 Ltr Aqua",
+   "https://20ltraqua.com/"
+  ],
+  "bookpani": [
+   "Book Pani Online",
+   "https://bookpanionline.com/product-category/20-litres-can/"
+  ],
+  "im": [
+   "IndiaMART, Mumbai",
+   "https://dir.indiamart.com/mumbai/mineral-water-jar.html?biz=30"
+  ],
+  "cv20": [
+   "Consumer Voice jar test",
+   "https://consumeraffairs.gov.in/public/upload/admin/cmsfiles/consumer_products/20-Litre_Packaged_Drinking_Water_consumer_products.pdf"
+  ],
+  "cv1": [
+   "Consumer Voice bottle test",
+   "https://consumeraffairs.nic.in/sites/default/files/file-uploads/ctocpas/Drinking-Water.pdf"
+  ],
+  "cc": [
+   "ClearPath fact sheet, 2026",
+   "https://clearpathcomplianceindia.com/blog-packaged-drinking-water-brands-india-2026-fact-sheet.html"
+  ],
+  "adv": [
+   "Advertising Reporter, 2026",
+   "https://www.advertisingreporter.com/advertising/campa-sure-spotlights-%E2%82%B915-price-tag-in-new-amitabh-bachchan-campaign/"
+  ],
+  "irctc": [
+   "IRCTC",
+   "https://irctc.com/rail-neer-introduction.html"
+  ],
+  "ksidc": [
+   "KSIDC, Kerala",
+   "https://ksidc.org/?p=50461"
+  ],
+  "mmr": [
+   "Maximize Market Research, 2026",
+   "https://www.maximizemarketresearch.com/market-report/india-bottled-water-market/20197/"
+  ],
+  "inv": [
+   "Inventiva, 2026",
+   "https://www.inventiva.co.in/trends/top-10-best-bottled-water-brands-in-india-in-2027/"
+  ],
+  "bs": [
+   "Business Standard",
+   "https://www.business-standard.com/article/beyond-business/taste-the-waters-109122600020_1.html"
+  ],
+  "ys": [
+   "YourStory",
+   "https://yourstory.com/companies/evocus-h2o"
+  ],
+  "lok": [
+   "Lokmat Times",
+   "https://www.lokmattimes.com/lifestyle/5-best-alkaline-water-brands/amp"
+  ],
+  "bot": [
+   "Bottega del Sarto guide",
+   "https://www.shop.bottegadelsarto.com/feed/indias-alkaline-waters-youre-missing-out-725765"
+  ],
+  "ob": [
+   "Outlook Business",
+   "https://www.outlookbusiness.com/cest-la-vie/the-good-life/malaki-veen-and-evocush2o-are-redefining-the-meaning-of-bottled-water-6025"
+  ],
+  "iwp": [
+   "India Water Portal",
+   "https://www.indiawaterportal.org/drinking-water/technology-helps-provide-access-safe-drinking-water"
+  ],
+  "tri": [
+   "The Tribune",
+   "https://m.tribuneindia.com/article/meet-the-water-warriors/666670"
+  ],
+  "usaid": [
+   "SEWAH report, 2023",
+   "https://www.globalwaters.org/sites/default/files/financial_operational_report_may_2023.pdf"
+  ],
+  "ent": [
+   "Entrepreneur India, 2019",
+   "https://india.entrepreneur.com/en-in/technology/this-entrepreneur-is-building-worlds-first-technology/339058"
+  ],
+  "hg": [
+   "HouseGyan",
+   "https://www.housegyan.com/blog/top-water-purifier-brands-in-india"
+  ],
+  "bb": [
+   "BigBasket",
+   "https://www.bigbasket.com/pc/electronics/home-appliances/water-purifiers/"
+  ],
+  "croma": [
+   "Croma",
+   "https://croma.com/unboxed/5-best-water-purifier-brands-for-home"
+  ],
+  "sp": [
+   "Smartprix",
+   "https://www.smartprix.com/water_purifiers/?asc=1"
+  ],
+  "one": [
+   "Oneindia, 2024",
+   "https://www.oneindia.com/buying-advice/kitchen-dining/top-10-best-water-purifier-brands-in-india-3729853.html"
+  ],
+  "imk": [
+   "IndiaMART",
+   "https://m.indiamart.com/impcat/kent-water-purifiers.html"
+  ],
+  "bis": [
+   "BIS standard for packaged drinking water",
+   "https://services.bis.gov.in/tmp/1734690414.pdf"
+  ],
+  "spk": [
+   "Smartprix",
+   "https://www.smartprix.com/water_purifiers/price-below_55000"
+  ],
+  "im-bengaluru": [
+   "IndiaMART, Bengaluru",
+   "https://m.indiamart.com/city/bengaluru/packaged-drinking-water.html"
+  ],
+  "im-hyderabad": [
+   "IndiaMART, Hyderabad",
+   "https://m.indiamart.com/city/hyderabad/packaged-drinking-water.html"
+  ],
+  "im-mumbai": [
+   "IndiaMART, Mumbai",
+   "https://m.indiamart.com/city/mumbai/packaged-drinking-water.html"
+  ],
+  "im-kolkata": [
+   "IndiaMART, Kolkata",
+   "https://m.indiamart.com/city/kolkata/packaged-drinking-water.html"
+  ],
+  "im-delhi": [
+   "IndiaMART, Delhi",
+   "https://m.indiamart.com/city/delhi/packaged-drinking-water.html"
+  ],
+  "im-ahmedabad": [
+   "IndiaMART, Ahmedabad",
+   "https://m.indiamart.com/city/ahmedabad/packaged-drinking-water.html"
+  ],
+  "im-kochi": [
+   "IndiaMART, Kochi",
+   "https://m.indiamart.com/city/kochi/packaged-drinking-water.html"
+  ],
+  "im-chennai": [
+   "IndiaMART, Chennai",
+   "https://m.indiamart.com/city/chennai/packaged-drinking-water.html"
+  ],
+  "im-pune": [
+   "IndiaMART, Pune",
+   "https://m.indiamart.com/city/pune/packaged-drinking-water.html"
+  ],
+  "im-lucknow": [
+   "IndiaMART, Lucknow",
+   "https://m.indiamart.com/city/lucknow/packaged-drinking-water.html"
+  ],
+  "im-jaipur": [
+   "IndiaMART, Jaipur",
+   "https://m.indiamart.com/city/jaipur/packaged-drinking-water.html"
+  ],
+  "im-patna": [
+   "IndiaMART, Patna",
+   "https://m.indiamart.com/city/patna/packaged-drinking-water.html"
+  ],
+  "im-guwahati": [
+   "IndiaMART, Guwahati",
+   "https://m.indiamart.com/city/guwahati/packaged-drinking-water.html"
+  ],
+  "im-bhubaneswar": [
+   "IndiaMART, Bhubaneswar",
+   "https://m.indiamart.com/city/bhubaneswar/packaged-drinking-water.html"
+  ],
+  "im-indore": [
+   "IndiaMART, Indore",
+   "https://m.indiamart.com/city/indore/packaged-drinking-water.html"
+  ],
+  "im-chandigarh": [
+   "IndiaMART, Chandigarh",
+   "https://m.indiamart.com/city/chandigarh/packaged-drinking-water.html"
+  ],
+  "im-nagpur": [
+   "IndiaMART, Nagpur",
+   "https://m.indiamart.com/city/nagpur/packaged-drinking-water.html"
+  ],
+  "im-visakhapatnam": [
+   "IndiaMART, Visakhapatnam",
+   "https://m.indiamart.com/city/visakhapatnam/packaged-drinking-water.html"
+  ],
+  "im-raipur": [
+   "IndiaMART, Raipur",
+   "https://m.indiamart.com/city/raipur/packaged-drinking-water.html"
+  ],
+  "im-ranchi": [
+   "IndiaMART, Ranchi",
+   "https://m.indiamart.com/city/ranchi/packaged-drinking-water.html"
+  ],
+  "im-coimbatore": [
+   "IndiaMART, Coimbatore",
+   "https://m.indiamart.com/city/coimbatore/packaged-drinking-water.html"
+  ],
+  "im-thiruvananthapuram": [
+   "IndiaMART, Thiruvananthapuram",
+   "https://m.indiamart.com/city/thiruvananthapuram/packaged-drinking-water.html"
+  ],
+  "ima": [
+   "IndiaMART",
+   "https://m.indiamart.com/impcat/packaged-drinking-water.html"
+  ],
+  "bis11": [
+   "BIS licence list, 2011",
+   "https://foodsafetynews.wordpress.com/wp-content/uploads/2011/11/isi_water.pdf"
+  ],
+  "fm": [
+   "Food Manifest, 2026",
+   "https://foodmanifest.com/24-packaged-water-units-face-fsda-notices-in-karnataka/"
+  ],
+  "nm": [
+   "NewsMeter, December 2026",
+   "https://newsmeter.in/hyderabad/crackdown-on-unsafe-bottled-water-licences-of-k2-king-aqua-natural-aqua-4-others-suspended-780653"
+  ],
+  "oas": [
+   "Oasera",
+   "https://oasera.com/"
+  ],
+  "pan": [
+   "Paniwale",
+   "https://www.paniwale.com/"
+  ],
+  "sab": [
+   "Buy Mineral Water",
+   "https://www.buymineralwater.in/branddatas/3297/641114/SABOLS"
+  ],
+  "sir": [
+   "Justdial, Chennai",
+   "https://www.justdial.com/jdmart/Chennai/Ggk-Aqua-Water-Company-Mambakkam/044PXX44-XX44-190815212149-A5Z8_BZDET/catalogue"
+  ],
+  "east": [
+   "IndiaMART, Kolkata",
+   "https://www.indiamart.com/proddetail/aquafina-20-litre-water-can-2849506151348.html"
+  ]
+ },
+ "groups": [
+  {
+   "id": "can",
+   "name": "20-litre cans",
+   "ro": "Maybe RO",
+   "about": "India’s standard for packaged drinking water lists RO as one allowed treatment. It doesn’t demand it. So a sealed, licensed can may still not be RO water.",
+   "src": "bis",
+   "items": [
+    {
+     "name": "Bisleri",
+     "maker": "Bisleri International",
+     "src": "cc"
+    },
+    {
+     "name": "Kinley",
+     "maker": "Coca-Cola",
+     "src": "cc"
+    },
+    {
+     "name": "Aquafina",
+     "maker": "PepsiCo",
+     "src": "cc"
+    },
+    {
+     "name": "Bailley",
+     "maker": "Parle Agro",
+     "src": "cc"
+    },
+    {
+     "name": "Oxyrich",
+     "maker": "Dhariwal Industries",
+     "src": "im"
+    },
+    {
+     "name": "DJB Jal",
+     "maker": "Delhi Jal Board",
+     "src": "cv20",
+     "place": "Delhi"
+    },
+    {
+     "name": "Pure Drop",
+     "note": "Delhi area, tested before March 2017",
+     "src": "cv20"
+    },
+    {
+     "name": "Finllie",
+     "src": "aquacart",
+     "place": "Bengaluru"
+    },
+    {
+     "name": "Fisher Aqua",
+     "src": "aquacart",
+     "place": "Bengaluru"
+    },
+    {
+     "name": "Royal King",
+     "src": "aquacart",
+     "place": "Bengaluru"
+    },
+    {
+     "name": "Hege",
+     "note": "Sold online",
+     "src": "aqua20"
+    },
+    {
+     "name": "H2u",
+     "note": "Sold online",
+     "src": "aqua20"
+    },
+    {
+     "name": "Green Water",
+     "note": "Sold online",
+     "src": "aqua20"
+    },
+    {
+     "name": "Bestone",
+     "note": "Sold online, added minerals",
+     "src": "bookpani"
+    },
+    {
+     "name": "Lavenjal",
+     "place": "Bengaluru",
+     "src": "im-bengaluru"
+    },
+    {
+     "name": "Aqvia",
+     "place": "Bengaluru",
+     "src": "im-bengaluru"
+    },
+    {
+     "name": "Woga Water",
+     "place": "Bengaluru",
+     "src": "im-bengaluru"
+    },
+    {
+     "name": "Basil",
+     "place": "Hyderabad",
+     "src": "im-hyderabad"
+    },
+    {
+     "name": "Aira",
+     "place": "Hyderabad",
+     "src": "im-hyderabad"
+    },
+    {
+     "name": "Aqua Daily",
+     "place": "Chennai",
+     "src": "im-chennai"
+    },
+    {
+     "name": "Vel Aqua",
+     "place": "Chennai",
+     "src": "im-chennai"
+    },
+    {
+     "name": "Kaveri",
+     "place": "Pune",
+     "src": "im-pune"
+    },
+    {
+     "name": "Kala",
+     "place": "Visakhapatnam",
+     "src": "im-visakhapatnam"
+    },
+    {
+     "name": "Vishvi",
+     "place": "Raipur",
+     "src": "im-raipur"
+    },
+    {
+     "name": "Kromatic",
+     "place": "Raipur",
+     "src": "im-raipur"
+    },
+    {
+     "name": "OWO",
+     "place": "Raipur",
+     "src": "im-raipur"
+    },
+    {
+     "name": "Health Plus",
+     "place": "Indore",
+     "src": "im-indore"
+    },
+    {
+     "name": "Nivra",
+     "place": "Guwahati",
+     "src": "im-guwahati"
+    },
+    {
+     "name": "Era Fresh",
+     "place": "Kochi",
+     "src": "im-kochi"
+    },
+    {
+     "name": "Oasera",
+     "place": "Hyderabad",
+     "note": "Alkaline",
+     "src": "oas"
+    },
+    {
+     "name": "Paniwale",
+     "place": "Pune",
+     "src": "pan"
+    },
+    {
+     "name": "Eastern Aqua",
+     "place": "Kolkata",
+     "src": "east"
+    },
+    {
+     "name": "Sabols",
+     "place": "Tamil Nadu",
+     "src": "sab"
+    },
+    {
+     "name": "Siruvani",
+     "place": "Chennai",
+     "src": "sir"
+    }
+   ]
+  },
+  {
+   "id": "bottle",
+   "name": "Bottled water",
+   "ro": "Maybe RO",
+   "about": "Same standard as the cans: treated and disinfected water, where RO is allowed but not required.",
+   "src": "bis",
+   "items": [
+    {
+     "name": "Rail Neer",
+     "maker": "IRCTC",
+     "note": "Trains and stations",
+     "src": "irctc"
+    },
+    {
+     "name": "Campa Sure",
+     "maker": "Reliance Consumer Products",
+     "src": "cc"
+    },
+    {
+     "name": "Independence",
+     "maker": "Reliance Consumer Products",
+     "src": "adv"
+    },
+    {
+     "name": "Tata Copper+",
+     "maker": "Tata Consumer Products",
+     "note": "Added copper",
+     "src": "mmr"
+    },
+    {
+     "name": "Kingfisher",
+     "maker": "United Breweries Group",
+     "src": "mmr"
+    },
+    {
+     "name": "McDowell’s",
+     "note": "In an older bottle test",
+     "src": "cv1"
+    },
+    {
+     "name": "Divya Jal",
+     "maker": "Patanjali",
+     "src": "mmr"
+    },
+    {
+     "name": "Hilly Aqua",
+     "maker": "Government of Kerala",
+     "note": "Kerala",
+     "src": "ksidc"
+    },
+    {
+     "name": "Clear Pani",
+     "maker": "Clear Beverages",
+     "src": "mmr"
+    },
+    {
+     "name": "Aab-e-Hayat",
+     "src": "mmr"
+    },
+    {
+     "name": "Aquafit",
+     "src": "mmr"
+    },
+    {
+     "name": "Blue Valley",
+     "src": "mmr"
+    }
+   ]
+  },
+  {
+   "id": "local",
+   "name": "Local brands by city",
+   "ro": "Maybe RO",
+   "about": "Brands listed for sale online in 22 cities, many of them small or regional. The same standard applies, so RO is allowed but not required. Spellings are as the sellers wrote them.",
+   "src": "bis",
+   "items": [
+    {
+     "name": "Aariva",
+     "place": "Ahmedabad",
+     "src": "im-ahmedabad"
+    },
+    {
+     "name": "Active Plus",
+     "place": "Indore",
+     "src": "im-indore"
+    },
+    {
+     "name": "Addplus",
+     "place": "Pune",
+     "src": "im-pune"
+    },
+    {
+     "name": "Agua",
+     "place": "Bhubaneswar",
+     "src": "im-bhubaneswar"
+    },
+    {
+     "name": "Aice",
+     "place": "Patna",
+     "src": "im-patna"
+    },
+    {
+     "name": "Aiwe",
+     "place": "Hyderabad",
+     "src": "im-hyderabad"
+    },
+    {
+     "name": "Alayna",
+     "place": "Kolkata",
+     "src": "im-kolkata"
+    },
+    {
+     "name": "Albion",
+     "place": "Delhi",
+     "src": "im-delhi"
+    },
+    {
+     "name": "Alora",
+     "place": "Lucknow",
+     "src": "im-lucknow"
+    },
+    {
+     "name": "Amoris",
+     "place": "Jaipur",
+     "src": "im-jaipur"
+    },
+    {
+     "name": "Annalaxmi",
+     "place": "Ahmedabad",
+     "src": "im-ahmedabad"
+    },
+    {
+     "name": "Aorban",
+     "place": "Lucknow",
+     "src": "im-lucknow"
+    },
+    {
+     "name": "Aqso",
+     "place": "Jaipur",
+     "src": "im-jaipur"
+    },
+    {
+     "name": "Aqua 100 Plus",
+     "place": "Thiruvananthapuram",
+     "src": "im-thiruvananthapuram"
+    },
+    {
+     "name": "Aqua Active",
+     "place": "Bengaluru",
+     "src": "im-bengaluru"
+    },
+    {
+     "name": "Aqua Advik",
+     "place": "Surat",
+     "src": "ima"
+    },
+    {
+     "name": "Aqua Best",
+     "place": "Chennai",
+     "src": "im-chennai"
+    },
+    {
+     "name": "Aqua Bhutan",
+     "place": "Kolkata",
+     "src": "im-kolkata"
+    },
+    {
+     "name": "Aqua Blue",
+     "place": "Place not given",
+     "src": "ima"
+    },
+    {
+     "name": "Aqua Charu",
+     "place": "Jaipur",
+     "src": "im-jaipur"
+    },
+    {
+     "name": "Aqua Diamond",
+     "place": "Kolkata",
+     "src": "im-kolkata"
+    },
+    {
+     "name": "Aqua Oxford",
+     "place": "Bengaluru",
+     "src": "im-bengaluru"
+    },
+    {
+     "name": "Aqua Puffin",
+     "place": "Uttar Pradesh",
+     "src": "ima"
+    },
+    {
+     "name": "Aqua Quick",
+     "place": "Mumbai",
+     "src": "im-mumbai"
+    },
+    {
+     "name": "Aqua Shine Premium",
+     "place": "Bengaluru",
+     "src": "im-bengaluru"
+    },
+    {
+     "name": "Aqua Swarn",
+     "place": "Ranchi",
+     "src": "im-ranchi"
+    },
+    {
+     "name": "Aqua-G",
+     "place": "Chennai",
+     "src": "im-chennai"
+    },
+    {
+     "name": "Aquacare",
+     "place": "Indore",
+     "src": "im-indore"
+    },
+    {
+     "name": "Aquafeel",
+     "place": "Pune",
+     "src": "im-pune"
+    },
+    {
+     "name": "Aquagreen",
+     "place": "Mumbai",
+     "src": "im-mumbai"
+    },
+    {
+     "name": "Aquaking",
+     "place": "Indore",
+     "src": "im-indore"
+    },
+    {
+     "name": "Aqualen",
+     "place": "Patna",
+     "src": "im-patna"
+    },
+    {
+     "name": "Aquashri",
+     "place": "Hyderabad",
+     "src": "im-hyderabad"
+    },
+    {
+     "name": "Aquavelly",
+     "place": "Mumbai",
+     "src": "im-mumbai"
+    },
+    {
+     "name": "Aquify",
+     "place": "Jaipur",
+     "src": "im-jaipur"
+    },
+    {
+     "name": "Ar Aqua",
+     "place": "Visakhapatnam",
+     "src": "im-visakhapatnam"
+    },
+    {
+     "name": "Artos",
+     "place": "Hyderabad",
+     "src": "im-hyderabad"
+    },
+    {
+     "name": "Astro",
+     "place": "Delhi",
+     "src": "im-delhi"
+    },
+    {
+     "name": "Atlantic Ice",
+     "place": "Ranchi",
+     "src": "im-ranchi"
+    },
+    {
+     "name": "Aureta",
+     "place": "Pune",
+     "src": "im-pune"
+    },
+    {
+     "name": "Avier",
+     "place": "Gujarat",
+     "src": "ima"
+    },
+    {
+     "name": "Awadh Neer",
+     "place": "Lucknow",
+     "src": "im-lucknow"
+    },
+    {
+     "name": "Ayser Aqua",
+     "place": "Chennai",
+     "src": "im-chennai"
+    },
+    {
+     "name": "Bagpiper",
+     "place": "Chandigarh",
+     "src": "im-chandigarh"
+    },
+    {
+     "name": "Bahamas",
+     "place": "Kolkata",
+     "src": "im-kolkata"
+    },
+    {
+     "name": "Barsat",
+     "place": "Kolkata",
+     "src": "im-kolkata"
+    },
+    {
+     "name": "BE",
+     "place": "Pune",
+     "src": "im-pune"
+    },
+    {
+     "name": "Believers",
+     "place": "Nagpur",
+     "src": "im-nagpur"
+    },
+    {
+     "name": "Bellboy I Vin",
+     "place": "Chennai",
+     "src": "im-chennai"
+    },
+    {
+     "name": "Biclear",
+     "place": "Nagpur",
+     "src": "im-nagpur"
+    },
+    {
+     "name": "Bilery",
+     "place": "Kochi",
+     "src": "im-kochi"
+    },
+    {
+     "name": "Bilsari",
+     "place": "Jaipur",
+     "src": "im-jaipur"
+    },
+    {
+     "name": "Bindu",
+     "place": "Delhi",
+     "src": "im-delhi"
+    },
+    {
+     "name": "Biofina",
+     "place": "Kolkata",
+     "src": "im-kolkata"
+    },
+    {
+     "name": "Biova",
+     "place": "Kolkata",
+     "src": "im-kolkata"
+    },
+    {
+     "name": "Bishaka",
+     "place": "Kolkata",
+     "src": "im-kolkata"
+    },
+    {
+     "name": "Blaster",
+     "place": "Surat",
+     "src": "ima"
+    },
+    {
+     "name": "Bleu",
+     "place": "Kochi",
+     "src": "im-kochi"
+    },
+    {
+     "name": "Blue In",
+     "place": "Coimbatore",
+     "src": "im-coimbatore"
+    },
+    {
+     "name": "Blue Marin",
+     "place": "Nagpur",
+     "src": "im-nagpur"
+    },
+    {
+     "name": "Blue Ripple",
+     "place": "Place not given",
+     "src": "ima"
+    },
+    {
+     "name": "Blue Tonic",
+     "place": "Ahmedabad",
+     "src": "im-ahmedabad"
+    },
+    {
+     "name": "Bluveraa",
+     "place": "Delhi",
+     "src": "im-delhi"
+    },
+    {
+     "name": "BondBlu",
+     "place": "Delhi",
+     "src": "im-delhi"
+    },
+    {
+     "name": "Bornfire",
+     "place": "Lucknow",
+     "src": "im-lucknow"
+    },
+    {
+     "name": "BR Empire",
+     "place": "Pune",
+     "src": "im-pune"
+    },
+    {
+     "name": "Bublee",
+     "place": "Visakhapatnam",
+     "src": "im-visakhapatnam"
+    },
+    {
+     "name": "Chanchal",
+     "place": "Bhubaneswar",
+     "src": "im-bhubaneswar"
+    },
+    {
+     "name": "Cool Fina",
+     "place": "Pune",
+     "src": "im-pune"
+    },
+    {
+     "name": "Covai",
+     "place": "Coimbatore",
+     "src": "im-coimbatore"
+    },
+    {
+     "name": "Crowing",
+     "place": "Indore",
+     "src": "im-indore"
+    },
+    {
+     "name": "Crysalin",
+     "place": "Chandigarh",
+     "src": "im-chandigarh"
+    },
+    {
+     "name": "Crystal Water",
+     "place": "Ranchi",
+     "src": "im-ranchi"
+    },
+    {
+     "name": "Cuwa Premium",
+     "place": "Thiruvananthapuram",
+     "src": "im-thiruvananthapuram"
+    },
+    {
+     "name": "Cyrsta Blue",
+     "place": "Delhi",
+     "src": "im-delhi"
+    },
+    {
+     "name": "Daily Belley",
+     "place": "Chennai",
+     "src": "im-chennai"
+    },
+    {
+     "name": "Dazzle",
+     "place": "Bhubaneswar",
+     "src": "im-bhubaneswar"
+    },
+    {
+     "name": "Dew Fresh",
+     "place": "Kochi",
+     "src": "im-kochi"
+    },
+    {
+     "name": "Dew Pure",
+     "place": "Kolkata",
+     "src": "im-kolkata"
+    },
+    {
+     "name": "Dhaara",
+     "place": "Guwahati",
+     "src": "im-guwahati"
+    },
+    {
+     "name": "Dhaara Plus",
+     "place": "Hyderabad",
+     "src": "im-hyderabad"
+    },
+    {
+     "name": "Diana",
+     "place": "Patna",
+     "src": "im-patna"
+    },
+    {
+     "name": "Digital Aqua",
+     "place": "Jaipur",
+     "src": "im-jaipur"
+    },
+    {
+     "name": "DSP",
+     "place": "Bengaluru",
+     "src": "im-bengaluru"
+    },
+    {
+     "name": "Earth Drop",
+     "place": "Bengaluru",
+     "src": "im-bengaluru"
+    },
+    {
+     "name": "Eco Neer",
+     "place": "Patna",
+     "src": "im-patna"
+    },
+    {
+     "name": "Ekva",
+     "place": "Patna",
+     "src": "im-patna"
+    },
+    {
+     "name": "Elegant",
+     "place": "Raipur",
+     "src": "im-raipur"
+    },
+    {
+     "name": "Elixir",
+     "place": "Kolkata",
+     "src": "im-kolkata"
+    },
+    {
+     "name": "Ellen",
+     "place": "Delhi",
+     "src": "im-delhi"
+    },
+    {
+     "name": "Favrito",
+     "place": "Rajkot",
+     "src": "ima"
+    },
+    {
+     "name": "Flora",
+     "place": "Mumbai",
+     "src": "im-mumbai"
+    },
+    {
+     "name": "FM Aqua",
+     "place": "Karnataka",
+     "src": "fm"
+    },
+    {
+     "name": "Foster",
+     "place": "Guwahati",
+     "src": "im-guwahati"
+    },
+    {
+     "name": "Fountain Drop",
+     "place": "Bhubaneswar",
+     "src": "im-bhubaneswar"
+    },
+    {
+     "name": "Freegan",
+     "place": "Lucknow",
+     "src": "im-lucknow"
+    },
+    {
+     "name": "Fressy",
+     "place": "Lucknow",
+     "src": "im-lucknow"
+    },
+    {
+     "name": "Frostive",
+     "place": "Ranchi",
+     "src": "im-ranchi"
+    },
+    {
+     "name": "Future Choice",
+     "place": "Indore",
+     "src": "im-indore"
+    },
+    {
+     "name": "Glaciers",
+     "place": "Thiruvananthapuram",
+     "src": "im-thiruvananthapuram"
+    },
+    {
+     "name": "Golden Signature",
+     "place": "Bengaluru",
+     "src": "im-bengaluru"
+    },
+    {
+     "name": "Golden Valley",
+     "place": "Kochi",
+     "src": "im-kochi"
+    },
+    {
+     "name": "Goodew",
+     "place": "Karnataka",
+     "src": "fm"
+    },
+    {
+     "name": "Gorbandh",
+     "place": "Barmer",
+     "src": "ima"
+    },
+    {
+     "name": "Gravels",
+     "place": "Bengaluru",
+     "src": "im-bengaluru"
+    },
+    {
+     "name": "H2RO",
+     "place": "Ahmedabad",
+     "src": "im-ahmedabad"
+    },
+    {
+     "name": "Hana",
+     "place": "Patna",
+     "src": "im-patna"
+    },
+    {
+     "name": "Healthgoal",
+     "place": "Lucknow",
+     "src": "im-lucknow"
+    },
+    {
+     "name": "Hillsqueen",
+     "place": "Guwahati",
+     "src": "im-guwahati"
+    },
+    {
+     "name": "Himadri Jal",
+     "place": "Ranchi",
+     "src": "im-ranchi"
+    },
+    {
+     "name": "Hunk",
+     "place": "Nagpur",
+     "src": "im-nagpur"
+    },
+    {
+     "name": "Huvira",
+     "place": "Ahmedabad",
+     "src": "im-ahmedabad"
+    },
+    {
+     "name": "Hydrofuel",
+     "place": "Jaipur",
+     "src": "im-jaipur"
+    },
+    {
+     "name": "Indraneer Water",
+     "place": "Lucknow",
+     "src": "im-lucknow"
+    },
+    {
+     "name": "Jenny",
+     "place": "Nagpur",
+     "src": "im-nagpur"
+    },
+    {
+     "name": "K2 King Aqua",
+     "place": "Hyderabad",
+     "note": "Licence suspended, 4 December 2026",
+     "src": "nm"
+    },
+    {
+     "name": "Kaelin",
+     "place": "Bhubaneswar",
+     "src": "im-bhubaneswar"
+    },
+    {
+     "name": "Kaimur Neer",
+     "place": "Delhi",
+     "src": "im-delhi"
+    },
+    {
+     "name": "Ken",
+     "place": "Pune",
+     "src": "im-pune"
+    },
+    {
+     "name": "Kevala Niru",
+     "place": "Bengaluru",
+     "src": "im-bengaluru"
+    },
+    {
+     "name": "Kinjal Plus",
+     "place": "Patna",
+     "src": "im-patna"
+    },
+    {
+     "name": "Kleenjal",
+     "place": "Chandigarh",
+     "src": "im-chandigarh"
+    },
+    {
+     "name": "Klue",
+     "place": "Patna",
+     "src": "im-patna"
+    },
+    {
+     "name": "Laguna",
+     "place": "Ranchi",
+     "src": "im-ranchi"
+    },
+    {
+     "name": "Liquid Life",
+     "place": "Chandigarh",
+     "src": "im-chandigarh"
+    },
+    {
+     "name": "Liquid Ocean",
+     "place": "Indore",
+     "src": "im-indore"
+    },
+    {
+     "name": "Litedrop",
+     "place": "Bhubaneswar",
+     "src": "im-bhubaneswar"
+    },
+    {
+     "name": "Liyara",
+     "place": "Kochi",
+     "src": "im-kochi"
+    },
+    {
+     "name": "Lusora",
+     "place": "Jaipur",
+     "src": "im-jaipur"
+    },
+    {
+     "name": "Malla Aqua",
+     "place": "Chennai",
+     "src": "im-chennai"
+    },
+    {
+     "name": "Manago",
+     "place": "Raipur",
+     "src": "im-raipur"
+    },
+    {
+     "name": "Masti",
+     "place": "Mumbai",
+     "src": "im-mumbai"
+    },
+    {
+     "name": "Meredith Agua",
+     "place": "Nagpur",
+     "src": "im-nagpur"
+    },
+    {
+     "name": "Mieral",
+     "place": "Thiruvananthapuram",
+     "src": "im-thiruvananthapuram"
+    },
+    {
+     "name": "Milka Wonder",
+     "place": "Kochi",
+     "src": "im-kochi"
+    },
+    {
+     "name": "Milma",
+     "place": "Thiruvananthapuram",
+     "src": "im-thiruvananthapuram"
+    },
+    {
+     "name": "Minerally",
+     "place": "Pune",
+     "src": "im-pune"
+    },
+    {
+     "name": "Miniral Sprint",
+     "place": "Kochi",
+     "src": "im-kochi"
+    },
+    {
+     "name": "Minoxy",
+     "place": "Chandigarh",
+     "src": "im-chandigarh"
+    },
+    {
+     "name": "Mivo Plus",
+     "place": "Lucknow",
+     "src": "im-lucknow"
+    },
+    {
+     "name": "Monicas Century",
+     "place": "Bengaluru",
+     "src": "im-bengaluru"
+    },
+    {
+     "name": "Mountain Aqua",
+     "place": "Karnataka",
+     "src": "fm"
+    },
+    {
+     "name": "Mr Aqua",
+     "place": "Coimbatore",
+     "src": "im-coimbatore"
+    },
+    {
+     "name": "Mr. Butler",
+     "place": "Kochi",
+     "src": "im-kochi"
+    },
+    {
+     "name": "Natural Aqua",
+     "place": "Hyderabad",
+     "note": "Licence suspended, 4 December 2026",
+     "src": "nm"
+    },
+    {
+     "name": "Natural H2O",
+     "place": "Lucknow",
+     "src": "im-lucknow"
+    },
+    {
+     "name": "Need H2O",
+     "place": "Indore",
+     "src": "im-indore"
+    },
+    {
+     "name": "Neeram",
+     "place": "Karnataka",
+     "src": "fm"
+    },
+    {
+     "name": "Neycer",
+     "place": "Bengaluru",
+     "src": "im-bengaluru"
+    },
+    {
+     "name": "Nice Aqua",
+     "place": "Chennai",
+     "src": "im-chennai"
+    },
+    {
+     "name": "Nireta",
+     "place": "Karnataka",
+     "src": "fm"
+    },
+    {
+     "name": "Novika",
+     "place": "Lucknow",
+     "src": "im-lucknow"
+    },
+    {
+     "name": "Oasis Wa Ve",
+     "place": "Hyderabad",
+     "src": "im-hyderabad"
+    },
+    {
+     "name": "Ocean Aqua",
+     "place": "Pune",
+     "src": "im-pune"
+    },
+    {
+     "name": "Ocean Gelide",
+     "place": "Indore",
+     "src": "im-indore"
+    },
+    {
+     "name": "Odishi",
+     "place": "Ranchi",
+     "src": "im-ranchi"
+    },
+    {
+     "name": "Oh Panii",
+     "place": "Pune",
+     "src": "im-pune"
+    },
+    {
+     "name": "Ooraa",
+     "place": "Visakhapatnam",
+     "src": "im-visakhapatnam"
+    },
+    {
+     "name": "Oswal",
+     "place": "Jaipur",
+     "src": "im-jaipur"
+    },
+    {
+     "name": "Oxira",
+     "place": "Ahmedabad",
+     "src": "im-ahmedabad"
+    },
+    {
+     "name": "Oxybuzz",
+     "place": "Pune",
+     "src": "im-pune"
+    },
+    {
+     "name": "Oxycold",
+     "place": "Mumbai",
+     "src": "im-mumbai"
+    },
+    {
+     "name": "Oxycool",
+     "place": "Mumbai",
+     "src": "im-mumbai"
+    },
+    {
+     "name": "Oxylite",
+     "place": "Kolkata",
+     "src": "im-kolkata"
+    },
+    {
+     "name": "Oxynat",
+     "place": "Mumbai",
+     "src": "im-mumbai"
+    },
+    {
+     "name": "Oxypro",
+     "place": "Mumbai",
+     "src": "im-mumbai"
+    },
+    {
+     "name": "Oxyriva",
+     "place": "Pune",
+     "src": "im-pune"
+    },
+    {
+     "name": "Oxysilver",
+     "place": "Nagpur",
+     "src": "im-nagpur"
+    },
+    {
+     "name": "Oxyvilla",
+     "place": "Mumbai",
+     "src": "im-mumbai"
+    },
+    {
+     "name": "Oz2o",
+     "place": "Ahmedabad",
+     "src": "im-ahmedabad"
+    },
+    {
+     "name": "Ozen",
+     "place": "Bhubaneswar",
+     "src": "im-bhubaneswar"
+    },
+    {
+     "name": "Pamba",
+     "place": "Coimbatore",
+     "src": "im-coimbatore"
+    },
+    {
+     "name": "Paniyam",
+     "place": "Pune",
+     "src": "im-pune"
+    },
+    {
+     "name": "Parisudham",
+     "place": "Kochi",
+     "src": "im-kochi"
+    },
+    {
+     "name": "Parker Aqua",
+     "place": "Indore",
+     "src": "im-indore"
+    },
+    {
+     "name": "Parry’s",
+     "place": "Chennai",
+     "src": "im-chennai"
+    },
+    {
+     "name": "Penguin",
+     "place": "Ahmedabad",
+     "src": "im-ahmedabad"
+    },
+    {
+     "name": "Phalcon",
+     "place": "Ahmedabad",
+     "src": "ima"
+    },
+    {
+     "name": "Plabo Plus",
+     "place": "Bhubaneswar",
+     "src": "im-bhubaneswar"
+    },
+    {
+     "name": "Plus Crystal Clear",
+     "place": "Jaipur",
+     "src": "im-jaipur"
+    },
+    {
+     "name": "Pristine",
+     "place": "Nagpur",
+     "src": "im-nagpur"
+    },
+    {
+     "name": "Pure N Fitt",
+     "place": "Lucknow",
+     "src": "im-lucknow"
+    },
+    {
+     "name": "PureSip",
+     "place": "Jaipur",
+     "src": "im-jaipur"
+    },
+    {
+     "name": "Pureza Water",
+     "place": "Hyderabad",
+     "src": "im-hyderabad"
+    },
+    {
+     "name": "R E Natures",
+     "place": "Bengaluru",
+     "src": "im-bengaluru"
+    },
+    {
+     "name": "Rano Fresh",
+     "place": "Coimbatore",
+     "src": "im-coimbatore"
+    },
+    {
+     "name": "Refresh Q",
+     "place": "Bhubaneswar",
+     "src": "im-bhubaneswar"
+    },
+    {
+     "name": "Reva",
+     "place": "Mumbai",
+     "src": "im-mumbai"
+    },
+    {
+     "name": "Reva Royal",
+     "place": "Ahmedabad",
+     "src": "im-ahmedabad"
+    },
+    {
+     "name": "Rishabhadri",
+     "place": "Karnataka",
+     "src": "fm"
+    },
+    {
+     "name": "Riya Pure Drop",
+     "place": "Mumbai",
+     "src": "im-mumbai"
+    },
+    {
+     "name": "Rock Water",
+     "place": "Ranchi",
+     "src": "im-ranchi"
+    },
+    {
+     "name": "RovarHills",
+     "place": "Nagpur",
+     "src": "im-nagpur"
+    },
+    {
+     "name": "Royal Challenge",
+     "place": "Bengaluru",
+     "src": "im-bengaluru"
+    },
+    {
+     "name": "Royal Drop Signature",
+     "place": "Bengaluru",
+     "src": "im-bengaluru"
+    },
+    {
+     "name": "Royal Stag",
+     "place": "Delhi",
+     "src": "im-delhi"
+    },
+    {
+     "name": "Royalry",
+     "place": "Bhubaneswar",
+     "src": "im-bhubaneswar"
+    },
+    {
+     "name": "Safe N Sure",
+     "place": "Kolkata",
+     "src": "im-kolkata"
+    },
+    {
+     "name": "Sanjeevani",
+     "place": "Patna",
+     "src": "im-patna"
+    },
+    {
+     "name": "Saqua",
+     "place": "Hyderabad",
+     "src": "im-hyderabad"
+    },
+    {
+     "name": "Shafi",
+     "place": "Nagpur",
+     "src": "im-nagpur"
+    },
+    {
+     "name": "Shivalingeshwara",
+     "place": "Karnataka",
+     "src": "fm"
+    },
+    {
+     "name": "Shubh Plus",
+     "place": "Visakhapatnam",
+     "src": "im-visakhapatnam"
+    },
+    {
+     "name": "Silva",
+     "place": "Kolkata",
+     "src": "im-kolkata"
+    },
+    {
+     "name": "Sipdrop",
+     "place": "Mumbai",
+     "src": "im-mumbai"
+    },
+    {
+     "name": "Siperb",
+     "place": "Mumbai",
+     "src": "im-mumbai"
+    },
+    {
+     "name": "Siya",
+     "place": "Karnataka",
+     "src": "fm"
+    },
+    {
+     "name": "Skyveda",
+     "place": "Hyderabad",
+     "src": "im-hyderabad"
+    },
+    {
+     "name": "SLV Aqua King",
+     "place": "Karnataka",
+     "src": "fm"
+    },
+    {
+     "name": "SM Aqua",
+     "place": "Karnataka",
+     "src": "fm"
+    },
+    {
+     "name": "Smart Cool",
+     "place": "Mumbai",
+     "src": "im-mumbai"
+    },
+    {
+     "name": "Softy",
+     "place": "Pune",
+     "src": "im-pune"
+    },
+    {
+     "name": "Spinz Aqua",
+     "place": "Thiruvananthapuram",
+     "src": "im-thiruvananthapuram"
+    },
+    {
+     "name": "Springwell",
+     "place": "Chandigarh",
+     "src": "im-chandigarh"
+    },
+    {
+     "name": "Swaach",
+     "place": "Visakhapatnam",
+     "src": "im-visakhapatnam"
+    },
+    {
+     "name": "Sweedrops",
+     "place": "Lucknow",
+     "src": "im-lucknow"
+    },
+    {
+     "name": "Tattv",
+     "place": "Jaipur",
+     "src": "im-jaipur"
+    },
+    {
+     "name": "Teacher’s",
+     "place": "Hyderabad",
+     "src": "im-hyderabad"
+    },
+    {
+     "name": "Tip Tip",
+     "place": "Indore",
+     "src": "im-indore"
+    },
+    {
+     "name": "TMC Aqua",
+     "place": "Ahmedabad",
+     "src": "im-ahmedabad"
+    },
+    {
+     "name": "Tuli H2O",
+     "place": "Lucknow",
+     "src": "im-lucknow"
+    },
+    {
+     "name": "Tulsi Aqua",
+     "place": "Kolkata",
+     "src": "im-kolkata"
+    },
+    {
+     "name": "Tulsi Dhara",
+     "place": "Indore",
+     "src": "im-indore"
+    },
+    {
+     "name": "Vah Kesari Drops",
+     "place": "Pune",
+     "src": "im-pune"
+    },
+    {
+     "name": "Vaishu",
+     "place": "Jaipur",
+     "src": "im-jaipur"
+    },
+    {
+     "name": "Varun Aqua",
+     "place": "Visakhapatnam",
+     "src": "im-visakhapatnam"
+    },
+    {
+     "name": "Vedhathiri",
+     "place": "Kochi",
+     "src": "im-kochi"
+    },
+    {
+     "name": "Vinn Cool",
+     "place": "Chennai",
+     "src": "im-chennai"
+    },
+    {
+     "name": "Vishwas",
+     "place": "Hyderabad",
+     "src": "im-hyderabad"
+    },
+    {
+     "name": "Vita Aqua",
+     "place": "Patna",
+     "src": "im-patna"
+    },
+    {
+     "name": "Vodafine",
+     "place": "Chennai",
+     "src": "im-chennai"
+    },
+    {
+     "name": "Volga",
+     "place": "Thiruvananthapuram",
+     "src": "im-thiruvananthapuram"
+    },
+    {
+     "name": "Waterux",
+     "place": "Mumbai",
+     "src": "im-mumbai"
+    },
+    {
+     "name": "Well Mineral",
+     "place": "Visakhapatnam",
+     "src": "im-visakhapatnam"
+    },
+    {
+     "name": "Woy",
+     "place": "Hyderabad",
+     "src": "im-hyderabad"
+    },
+    {
+     "name": "Yesh",
+     "place": "Ahmedabad",
+     "src": "im-ahmedabad"
+    },
+    {
+     "name": "Zineral Elite",
+     "place": "Ranchi",
+     "src": "im-ranchi"
+    },
+    {
+     "name": "Zurica",
+     "place": "Mumbai",
+     "src": "im-mumbai"
+    }
+   ]
+  },
+  {
+   "id": "lic",
+   "name": "Tamil Nadu’s old licence list",
+   "ro": "Look it up",
+   "about": "Brand names on a list of BIS licences for Tamil Nadu from 2011. Many may have closed, changed hands or changed name since. A name here doesn’t show a licence is valid today.",
+   "src": "bis11",
+   "items": [
+    {
+     "name": "Achi",
+     "place": "Nagapattinam",
+     "src": "bis11"
+    },
+    {
+     "name": "Alagar",
+     "place": "Madurai",
+     "src": "bis11"
+    },
+    {
+     "name": "Amarvathi",
+     "place": "Thiruvallur",
+     "src": "bis11"
+    },
+    {
+     "name": "Amsa",
+     "place": "Krishnagiri",
+     "src": "bis11"
+    },
+    {
+     "name": "Amuthasurabhi",
+     "place": "Chennai",
+     "src": "bis11"
+    },
+    {
+     "name": "Anantham",
+     "place": "Chennai",
+     "src": "bis11"
+    },
+    {
+     "name": "Andavar",
+     "place": "Tiruchirappalli",
+     "src": "bis11"
+    },
+    {
+     "name": "Annai",
+     "place": "Kancheepuram",
+     "src": "bis11"
+    },
+    {
+     "name": "Apoorva",
+     "place": "Krishnagiri",
+     "src": "bis11"
+    },
+    {
+     "name": "Apoorvaa",
+     "place": "Chennai",
+     "src": "bis11"
+    },
+    {
+     "name": "Aqua Cascade",
+     "place": "Villupuram",
+     "src": "bis11"
+    },
+    {
+     "name": "Aqua Citizen",
+     "place": "Chennai",
+     "src": "bis11"
+    },
+    {
+     "name": "Aqua Cleer",
+     "place": "Chennai",
+     "src": "bis11"
+    },
+    {
+     "name": "Aqua Fameen",
+     "place": "Nagapattinam",
+     "src": "bis11"
+    },
+    {
+     "name": "Aqua Fast",
+     "place": "Chennai",
+     "src": "bis11"
+    },
+    {
+     "name": "Aqua Fine",
+     "place": "Krishnagiri",
+     "src": "bis11"
+    },
+    {
+     "name": "Aqua Jalla",
+     "place": "Villupuram",
+     "src": "bis11"
+    },
+    {
+     "name": "Aqua Park",
+     "place": "Kancheepuram",
+     "src": "bis11"
+    },
+    {
+     "name": "Aqua Puraa",
+     "place": "Dindigul",
+     "src": "bis11"
+    },
+    {
+     "name": "Aqua Rich",
+     "place": "Thanjavur",
+     "src": "bis11"
+    },
+    {
+     "name": "Aqua Richie",
+     "place": "Chennai",
+     "src": "bis11"
+    },
+    {
+     "name": "Aqua Sakthi",
+     "place": "Kancheepuram",
+     "src": "bis11"
+    },
+    {
+     "name": "Aqua SDS",
+     "place": "Chennai",
+     "src": "bis11"
+    },
+    {
+     "name": "Aqua Silva",
+     "place": "Dharmapuri",
+     "src": "bis11"
+    },
+    {
+     "name": "Aqua Spark",
+     "place": "Kancheepuram",
+     "src": "bis11"
+    },
+    {
+     "name": "Aqua Spring",
+     "place": "Chennai",
+     "src": "bis11"
+    },
+    {
+     "name": "Aquaa Fresh",
+     "place": "Madurai",
+     "src": "bis11"
+    },
+    {
+     "name": "Aquaa Soft",
+     "place": "Chennai",
+     "src": "bis11"
+    },
+    {
+     "name": "Aquaa Time",
+     "place": "Thiruvallur",
+     "src": "bis11"
+    },
+    {
+     "name": "Aqualine",
+     "place": "Tirunelveli",
+     "src": "bis11"
+    },
+    {
+     "name": "ARC",
+     "place": "Dindigul",
+     "src": "bis11"
+    },
+    {
+     "name": "Art",
+     "place": "Namakkal",
+     "src": "bis11"
+    },
+    {
+     "name": "Asian Aqua",
+     "place": "Sivaganga",
+     "src": "bis11"
+    },
+    {
+     "name": "Atlantica",
+     "place": "Chennai",
+     "src": "bis11"
+    },
+    {
+     "name": "Auqa Shine",
+     "place": "Chennai",
+     "src": "bis11"
+    },
+    {
+     "name": "Auro Real",
+     "place": "Villupuram",
+     "src": "bis11"
+    },
+    {
+     "name": "Auro Tejass",
+     "place": "Villupuram",
+     "src": "bis11"
+    },
+    {
+     "name": "Avinash",
+     "place": "Chennai",
+     "src": "bis11"
+    },
+    {
+     "name": "Barani",
+     "place": "Thiruvallur",
+     "src": "bis11"
+    },
+    {
+     "name": "Bloom",
+     "place": "Chennai",
+     "src": "bis11"
+    },
+    {
+     "name": "Brook",
+     "place": "Chennai",
+     "src": "bis11"
+    },
+    {
+     "name": "Chakra Gold Drops",
+     "place": "Villupuram",
+     "src": "bis11"
+    },
+    {
+     "name": "Chavi",
+     "place": "Virudhunagar",
+     "src": "bis11"
+    },
+    {
+     "name": "Classic",
+     "place": "Karur",
+     "src": "bis11"
+    },
+    {
+     "name": "Classique",
+     "place": "Villupuram",
+     "src": "bis11"
+    },
+    {
+     "name": "Delight",
+     "place": "Madurai",
+     "src": "bis11"
+    },
+    {
+     "name": "Diamond Drops",
+     "place": "Thiruvallur",
+     "src": "bis11"
+    },
+    {
+     "name": "Diamond Gold",
+     "place": "Thiruvallur",
+     "src": "bis11"
+    },
+    {
+     "name": "Diet Aqua",
+     "place": "Thiruvallur",
+     "src": "bis11"
+    },
+    {
+     "name": "Directors Special",
+     "place": "Kancheepuram",
+     "src": "bis11"
+    },
+    {
+     "name": "Dr Health",
+     "place": "Chennai",
+     "src": "bis11"
+    },
+    {
+     "name": "Esteem",
+     "place": "Chennai",
+     "src": "bis11"
+    },
+    {
+     "name": "Estena",
+     "place": "Thiruvallur",
+     "src": "bis11"
+    },
+    {
+     "name": "Ever Fresh",
+     "place": "Perambalur",
+     "src": "bis11"
+    },
+    {
+     "name": "Evertrust",
+     "place": "Chennai",
+     "src": "bis11"
+    },
+    {
+     "name": "Fameena",
+     "place": "Nagapattinam",
+     "src": "bis11"
+    },
+    {
+     "name": "Fiesta",
+     "place": "Villupuram",
+     "src": "bis11"
+    },
+    {
+     "name": "Fresh Day",
+     "place": "Namakkal",
+     "src": "bis11"
+    },
+    {
+     "name": "Fresh Dews",
+     "place": "Karur",
+     "src": "bis11"
+    },
+    {
+     "name": "Futech",
+     "place": "Kanniyakumari",
+     "src": "bis11"
+    },
+    {
+     "name": "Galaxy",
+     "place": "Thoothukudi",
+     "src": "bis11"
+    },
+    {
+     "name": "Gangar",
+     "place": "Thiruvallur",
+     "src": "bis11"
+    },
+    {
+     "name": "Gemvictory",
+     "place": "Madurai",
+     "src": "bis11"
+    },
+    {
+     "name": "Golden",
+     "place": "Chennai",
+     "src": "bis11"
+    },
+    {
+     "name": "Green Valley Spring",
+     "place": "Chennai",
+     "src": "bis11"
+    },
+    {
+     "name": "Healthy Drops",
+     "place": "Chennai",
+     "src": "bis11"
+    },
+    {
+     "name": "Holy Aqua",
+     "place": "Thiruvallur",
+     "src": "bis11"
+    },
+    {
+     "name": "Honey",
+     "place": "Madurai",
+     "src": "bis11"
+    },
+    {
+     "name": "Hygene",
+     "place": "Villupuram",
+     "src": "bis11"
+    },
+    {
+     "name": "Image",
+     "place": "Thiruvallur",
+     "src": "bis11"
+    },
+    {
+     "name": "Indiana Springs",
+     "place": "Kancheepuram",
+     "src": "bis11"
+    },
+    {
+     "name": "J & J Aqua",
+     "place": "Madurai",
+     "src": "bis11"
+    },
+    {
+     "name": "Jaldhara",
+     "place": "Villupuram",
+     "src": "bis11"
+    },
+    {
+     "name": "Jeeva Nathi",
+     "place": "Tirunelveli",
+     "src": "bis11"
+    },
+    {
+     "name": "Jeevan Hi-Tech",
+     "place": "Thiruvallur",
+     "src": "bis11"
+    },
+    {
+     "name": "Jeevandhara",
+     "place": "Cuddalore",
+     "src": "bis11"
+    },
+    {
+     "name": "Kabila",
+     "place": "Namakkal",
+     "src": "bis11"
+    },
+    {
+     "name": "King Fresh",
+     "place": "Villupuram",
+     "src": "bis11"
+    },
+    {
+     "name": "Kinny",
+     "place": "Kancheepuram",
+     "src": "bis11"
+    },
+    {
+     "name": "Lime",
+     "place": "Thiruvallur",
+     "src": "bis11"
+    },
+    {
+     "name": "Mab Aqua Pro",
+     "place": "Thiruvallur",
+     "src": "bis11"
+    },
+    {
+     "name": "Madura Aqua",
+     "place": "Madurai",
+     "src": "bis11"
+    },
+    {
+     "name": "Mani Minerals",
+     "place": "Thiruvallur",
+     "src": "bis11"
+    },
+    {
+     "name": "Marina",
+     "place": "Kancheepuram",
+     "src": "bis11"
+    },
+    {
+     "name": "Maruvoor Aqua",
+     "place": "Kancheepuram",
+     "src": "bis11"
+    },
+    {
+     "name": "Marvel",
+     "place": "Chennai",
+     "src": "bis11"
+    },
+    {
+     "name": "Mass",
+     "place": "Sivaganga",
+     "src": "bis11"
+    },
+    {
+     "name": "Miracle",
+     "place": "Chennai",
+     "src": "bis11"
+    },
+    {
+     "name": "Moon Drops",
+     "place": "Thiruvallur",
+     "src": "bis11"
+    },
+    {
+     "name": "Narmodha",
+     "place": "Dharmapuri",
+     "src": "bis11"
+    },
+    {
+     "name": "Neem",
+     "place": "Villupuram",
+     "src": "bis11"
+    },
+    {
+     "name": "Nemo",
+     "place": "Chennai",
+     "src": "bis11"
+    },
+    {
+     "name": "New Aqua Fresh",
+     "place": "Chennai",
+     "src": "bis11"
+    },
+    {
+     "name": "Nile",
+     "place": "Tiruchirappalli",
+     "src": "bis11"
+    },
+    {
+     "name": "Ocean Blue",
+     "place": "Cuddalore",
+     "src": "bis11"
+    },
+    {
+     "name": "Omsakthi",
+     "place": "Krishnagiri",
+     "src": "bis11"
+    },
+    {
+     "name": "Oriental",
+     "place": "Thanjavur",
+     "src": "bis11"
+    },
+    {
+     "name": "Originatura",
+     "place": "Chennai",
+     "src": "bis11"
+    },
+    {
+     "name": "Paerich",
+     "place": "Theni",
+     "src": "bis11"
+    },
+    {
+     "name": "Palm",
+     "place": "Thiruvallur",
+     "src": "bis11"
+    },
+    {
+     "name": "Palsims Aqua Spring",
+     "place": "Kanniyakumari",
+     "src": "bis11"
+    },
+    {
+     "name": "Paular",
+     "place": "Chennai",
+     "src": "bis11"
+    },
+    {
+     "name": "Pearl",
+     "place": "Villupuram",
+     "src": "bis11"
+    },
+    {
+     "name": "People-1",
+     "place": "Kancheepuram",
+     "src": "bis11"
+    },
+    {
+     "name": "Peter Aqua",
+     "place": "Thiruvallur",
+     "src": "bis11"
+    },
+    {
+     "name": "Platinum",
+     "place": "Madurai",
+     "src": "bis11"
+    },
+    {
+     "name": "Plum",
+     "place": "Thiruvallur",
+     "src": "bis11"
+    },
+    {
+     "name": "Podhigai",
+     "place": "Thiruvallur",
+     "src": "bis11"
+    },
+    {
+     "name": "Pristineo",
+     "place": "Theni",
+     "src": "bis11"
+    },
+    {
+     "name": "Quibell",
+     "place": "Thoothukudi",
+     "src": "bis11"
+    },
+    {
+     "name": "Raasi",
+     "place": "Vellore",
+     "src": "bis11"
+    },
+    {
+     "name": "Rain Dew",
+     "place": "Cuddalore",
+     "src": "bis11"
+    },
+    {
+     "name": "Raj",
+     "place": "Dindigul",
+     "src": "bis11"
+    },
+    {
+     "name": "Repute",
+     "place": "Thiruvallur",
+     "src": "bis11"
+    },
+    {
+     "name": "Reta",
+     "place": "Karur",
+     "src": "bis11"
+    },
+    {
+     "name": "Right Choice",
+     "place": "Tirunelveli",
+     "src": "bis11"
+    },
+    {
+     "name": "Rivaa Blue",
+     "place": "Madurai",
+     "src": "bis11"
+    },
+    {
+     "name": "Rivo",
+     "place": "Madurai",
+     "src": "bis11"
+    },
+    {
+     "name": "Royal",
+     "place": "Madurai",
+     "src": "bis11"
+    },
+    {
+     "name": "Saaidanna",
+     "place": "Kancheepuram",
+     "src": "bis11"
+    },
+    {
+     "name": "Sai Shivani",
+     "place": "Chennai",
+     "src": "bis11"
+    },
+    {
+     "name": "Saravana Stores",
+     "place": "Chennai",
+     "src": "bis11"
+    },
+    {
+     "name": "Savera",
+     "place": "Thiruvallur",
+     "src": "bis11"
+    },
+    {
+     "name": "Seetal",
+     "place": "Thiruvallur",
+     "src": "bis11"
+    },
+    {
+     "name": "Select",
+     "place": "Vellore",
+     "src": "bis11"
+    },
+    {
+     "name": "Shiva Aqua",
+     "place": "Kancheepuram",
+     "src": "bis11"
+    },
+    {
+     "name": "Shree Aqua",
+     "place": "Vellore",
+     "src": "bis11"
+    },
+    {
+     "name": "Shreemathi",
+     "place": "Vellore",
+     "src": "bis11"
+    },
+    {
+     "name": "Shri Chakra",
+     "place": "Chennai",
+     "src": "bis11"
+    },
+    {
+     "name": "Signet",
+     "place": "Chennai",
+     "src": "bis11"
+    },
+    {
+     "name": "Silver Line",
+     "place": "Thiruvallur",
+     "src": "bis11"
+    },
+    {
+     "name": "Siru Malaai",
+     "place": "Dindigul",
+     "src": "bis11"
+    },
+    {
+     "name": "Skywel",
+     "place": "Kancheepuram",
+     "src": "bis11"
+    },
+    {
+     "name": "Smile",
+     "place": "Thiruvallur",
+     "src": "bis11"
+    },
+    {
+     "name": "Snow Valley",
+     "place": "Chennai",
+     "src": "bis11"
+    },
+    {
+     "name": "Solar",
+     "place": "Chennai",
+     "src": "bis11"
+    },
+    {
+     "name": "Sparkle",
+     "place": "Kancheepuram",
+     "src": "bis11"
+    },
+    {
+     "name": "SR Water",
+     "place": "Kancheepuram",
+     "src": "bis11"
+    },
+    {
+     "name": "Sree Lingam",
+     "place": "Kancheepuram",
+     "src": "bis11"
+    },
+    {
+     "name": "Sree Shakthi",
+     "place": "Dharmapuri",
+     "src": "bis11"
+    },
+    {
+     "name": "Sri Classik",
+     "place": "Thiruvallur",
+     "src": "bis11"
+    },
+    {
+     "name": "Sri Hills",
+     "place": "Cuddalore",
+     "src": "bis11"
+    },
+    {
+     "name": "Sri Saravana",
+     "place": "Chennai",
+     "src": "bis11"
+    },
+    {
+     "name": "Sringerii",
+     "place": "Chennai",
+     "src": "bis11"
+    },
+    {
+     "name": "Star",
+     "place": "Chennai",
+     "src": "bis11"
+    },
+    {
+     "name": "Starlee",
+     "place": "Kancheepuram",
+     "src": "bis11"
+    },
+    {
+     "name": "Sugam",
+     "place": "Vellore",
+     "src": "bis11"
+    },
+    {
+     "name": "Sugapriya",
+     "place": "Virudhunagar",
+     "src": "bis11"
+    },
+    {
+     "name": "Super Fine",
+     "place": "Virudhunagar",
+     "src": "bis11"
+    },
+    {
+     "name": "Super Gold",
+     "place": "Kancheepuram",
+     "src": "bis11"
+    },
+    {
+     "name": "Super Health",
+     "place": "Chennai",
+     "src": "bis11"
+    },
+    {
+     "name": "Suriya",
+     "place": "Chennai",
+     "src": "bis11"
+    },
+    {
+     "name": "Suvai",
+     "place": "Chennai",
+     "src": "bis11"
+    },
+    {
+     "name": "Suyambu",
+     "place": "Kancheepuram",
+     "src": "bis11"
+    },
+    {
+     "name": "Swastik",
+     "place": "Thiruvallur",
+     "src": "bis11"
+    },
+    {
+     "name": "Tafe",
+     "place": "Chennai",
+     "src": "bis11"
+    },
+    {
+     "name": "Thaaga",
+     "place": "Thiruvannamalai",
+     "src": "bis11"
+    },
+    {
+     "name": "Travellers Special",
+     "place": "Kancheepuram",
+     "src": "bis11"
+    },
+    {
+     "name": "Tulsi",
+     "place": "Chennai",
+     "src": "bis11"
+    },
+    {
+     "name": "Vani Aqua",
+     "place": "Thiruvallur",
+     "src": "bis11"
+    },
+    {
+     "name": "Varsha",
+     "place": "Thiruvallur",
+     "src": "bis11"
+    },
+    {
+     "name": "Velco",
+     "place": "Kancheepuram",
+     "src": "bis11"
+    },
+    {
+     "name": "Vijaya",
+     "place": "Chennai",
+     "src": "bis11"
+    },
+    {
+     "name": "Vimtto",
+     "place": "Nagapattinam",
+     "src": "bis11"
+    },
+    {
+     "name": "Vin&Vin",
+     "place": "Sivaganga",
+     "src": "bis11"
+    },
+    {
+     "name": "Vinayaka",
+     "place": "Chennai",
+     "src": "bis11"
+    },
+    {
+     "name": "Wave",
+     "place": "Thiruvallur",
+     "src": "bis11"
+    },
+    {
+     "name": "Winway",
+     "place": "Thanjavur",
+     "src": "bis11"
+    },
+    {
+     "name": "Zero-B",
+     "place": "Chennai",
+     "src": "bis11"
+    }
+   ]
+  },
+  {
+   "id": "mineral",
+   "name": "Natural mineral and spring",
+   "ro": "Not RO",
+   "about": "Bottled at its source with its own salts left in. A high TDS is normal here, so this app’s RO check doesn’t apply to it.",
+   "src": "bs",
+   "items": [
+    {
+     "name": "Himalayan",
+     "maker": "Tata Consumer Products",
+     "src": "mmr"
+    },
+    {
+     "name": "Vedica",
+     "maker": "Bisleri International",
+     "src": "cc"
+    },
+    {
+     "name": "Aava",
+     "src": "inv"
+    },
+    {
+     "name": "Qua",
+     "maker": "Narang Group",
+     "src": "mmr"
+    },
+    {
+     "name": "Mulshi Springs",
+     "note": "From near Pune",
+     "src": "bs"
+    },
+    {
+     "name": "Catch",
+     "maker": "DS Group",
+     "src": "mmr"
+    },
+    {
+     "name": "Heelian",
+     "src": "mmr"
+    },
+    {
+     "name": "Veen",
+     "maker": "Veen Waters India",
+     "src": "mmr"
+    },
+    {
+     "name": "Evian",
+     "maker": "Danone",
+     "note": "Imported",
+     "src": "mmr"
+    },
+    {
+     "name": "Volvic",
+     "note": "Imported",
+     "src": "mmr"
+    },
+    {
+     "name": "Perrier",
+     "maker": "Nestlé",
+     "note": "Imported",
+     "src": "mmr"
+    },
+    {
+     "name": "S.Pellegrino",
+     "maker": "Nestlé",
+     "note": "Imported",
+     "src": "mmr"
+    },
+    {
+     "name": "San Benedetto",
+     "note": "Imported",
+     "src": "mmr"
+    },
+    {
+     "name": "Fiji",
+     "note": "Imported",
+     "src": "mmr"
+    }
+   ]
+  },
+  {
+   "id": "alkaline",
+   "name": "Alkaline and premium",
+   "ro": "Read the label",
+   "about": "Sold on pH or added minerals. Minerals raise the TDS, so a TDS pen can’t show whether RO was used first.",
+   "src": "bot",
+   "items": [
+    {
+     "name": "Evocus",
+     "maker": "AV Organics",
+     "note": "Black alkaline water",
+     "src": "ys"
+    },
+    {
+     "name": "Alkalen",
+     "note": "Added electrolytes",
+     "src": "lok"
+    },
+    {
+     "name": "blk",
+     "src": "lok"
+    },
+    {
+     "name": "Aghora",
+     "note": "Black alkaline water",
+     "src": "bot"
+    },
+    {
+     "name": "Malaki",
+     "src": "ob"
+    }
+   ]
+  },
+  {
+   "id": "atm",
+   "name": "Water ATMs and village plants",
+   "ro": "Often RO",
+   "about": "Many run RO on the spot, but not all. JanaJal’s founder said in 2019 that its machines in the New Delhi council area didn’t use RO.",
+   "src": "ent",
+   "items": [
+    {
+     "name": "Piramal Sarvajal",
+     "maker": "Piramal Foundation",
+     "note": "Uses RO and UV",
+     "src": "iwp"
+    },
+    {
+     "name": "WaterHealth India",
+     "maker": "WaterHealth International",
+     "src": "tri"
+    },
+    {
+     "name": "JanaJal",
+     "maker": "Supremus Group",
+     "src": "tri"
+    },
+    {
+     "name": "Waterlife India",
+     "src": "usaid"
+    },
+    {
+     "name": "Swajal",
+     "src": "tri"
+    },
+    {
+     "name": "Pi Lo",
+     "src": "tri"
+    },
+    {
+     "name": "Safe Water Network India",
+     "src": "usaid"
+    },
+    {
+     "name": "Drinkwell Systems",
+     "src": "usaid"
+    },
+    {
+     "name": "Rite Water Solutions",
+     "src": "usaid"
+    }
+   ]
+  },
+  {
+   "id": "home",
+   "name": "Home purifiers",
+   "ro": "Check the model",
+   "about": "These brands sell RO machines, but some also sell UV and UF models that leave the salts in. Look for “RO” in the model’s name.",
+   "src": "spk",
+   "items": [
+    {
+     "name": "Kent",
+     "src": "hg"
+    },
+    {
+     "name": "Aquaguard",
+     "maker": "Eureka Forbes",
+     "src": "hg"
+    },
+    {
+     "name": "Pureit",
+     "src": "hg"
+    },
+    {
+     "name": "Livpure",
+     "src": "hg"
+    },
+    {
+     "name": "AO Smith",
+     "src": "hg"
+    },
+    {
+     "name": "Blue Star",
+     "src": "hg"
+    },
+    {
+     "name": "Havells",
+     "src": "croma"
+    },
+    {
+     "name": "LG PuriCare",
+     "maker": "LG",
+     "src": "bb"
+    },
+    {
+     "name": "Native",
+     "maker": "UC",
+     "src": "bb"
+    },
+    {
+     "name": "Croma",
+     "maker": "Croma",
+     "src": "bb"
+    },
+    {
+     "name": "V-Guard",
+     "src": "one"
+    },
+    {
+     "name": "Kenstar",
+     "src": "sp"
+    },
+    {
+     "name": "AquaDart",
+     "src": "one"
+    },
+    {
+     "name": "AquaGrand",
+     "src": "imk"
+    },
+    {
+     "name": "Aquafresh",
+     "src": "imk"
+    },
+    {
+     "name": "Aquasure",
+     "src": "imk"
+    }
+   ]
+  }
+ ]
+}
